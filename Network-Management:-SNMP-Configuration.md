@@ -1,0 +1,4 @@
+## Configure pfSense
+First Step to using SNMP on my network was to configure it on my firewall, fw01-matteck. I accessed pfSense from my mgmt server, and enabled it, setting my community string to SYS265, and make sure to bind it to the LAN network. Restart the service through the web client.
+
+Now it was time to set up my nmon machine, which I configured with a 10.0.5.11 IP address, hooked it up to the network, and gave it DNS records. I installed net-snmp-utils, which allowed me to monitor my firewall from that machine. I installed the same utility on web01, and created a custom snmpd.conf, which looked like    
