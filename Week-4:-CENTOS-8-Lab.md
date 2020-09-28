@@ -6,3 +6,7 @@ Once I did this, was instructed to set up new network configurations using nmcli
 
 
 Once this was done, I set about adding my centos8 machine to my domain. Since my DNS was already configured to my AD machine, I found a short guide online that told me to install some prereqs: realmd, sssd, oddjob, oddjob-mkhomedir, adcli, samba-common-tools, and krb5-workstation. Once I installed these, I used realm to discover and join my domain (matt.local). Once I did this, I found I could login to my domain administrator account on my centos8 machine, which I used the local admin on said machine to give my domain administrator root privileges on centos8. Once I had finished setting this up, I installed cockpit-dashboard (as it didn't come pre-installed) and I installed cockpit onto web01 and added it to my cockpit dashboard, allowing me to configure it from the cockpit web client. 
+
+## Things that helped me in this Lab:
+https://ostechnix.com/cockpit-monitor-administer-linux-servers-via-web-browser/#:~:text=Click%20on%20the%20"Dashboard"%20button,to%20monitor%20and%20click%20Add.
+https://www.server-world.info/en/note?os=CentOS_8&p=realmd
