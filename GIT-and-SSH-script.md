@@ -1,0 +1,6 @@
+# Git
+Today's lab was all about using Git to create a seamless directory. I actually really like Git, and I like the way it's set up to make it easy to make changes to the repository and collect them. Its especially useful when working with multiple people on the same project, as changes can be made and backed up almost simultaneously. 
+I set up and installed git on my docker01, web01, and mgmt01 machines, and used this Tech Journal as my repository. I also added my essential configuration files from the docker machine to the repo to test adding, committing, pushing and pulling from git, which went fine.
+
+# SSH
+Once I had configured git on my three machines, which was very simple if not time-consuming, I went about setting up ssh logins using public keys. In order to do this, I created a script that could create a new user, and configure it to log in with on ssh with a given public-private key pair, the public key of which is available on the repository. You can read the script that I wrote [here](https://github.com/Eckmatt/Tech-Journal/blob/master/SYS265/linux/centos7/secure-ssh.sh). Once running this script, I managed to ssh onto my docker01 from web without using a password.
