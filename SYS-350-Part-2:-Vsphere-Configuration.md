@@ -1,0 +1,5 @@
+###Intro
+For this lab, I set about configuring Vsphere to run on my network, so I could use that to manage my nested ESXI servers. In this documentation, I will be detailing my notes on this process as well as problems I ran into along the way.
+
+###Part 1: Install
+Installing Vsphere is a multifaceted process, but the installer does a pretty serviceable job of guiding you through it. I did initially get confused, thinking that I should mount the VCSA to my nested ESXI device rather than mount it to the physical host. In order to install the VCSA, you must first provide the installer with the ESXi machine's ip or hostname, username, and password. Using the root username and password here is probably the easiest. Once that is done, you have to give the new VCSA a name, as well as a root password. Then, select the deployment size, I chose to deploy mine as small, which is ultimately based on how many hosts and machines you wanted to configure.
