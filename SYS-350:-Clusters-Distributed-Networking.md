@@ -1,0 +1,6 @@
+### Distributed Switch (Part 1: Completed 2/28/2021)
+My first task for this lab was creating a Distributed Switch on vCenter, which was a relatively simple process - under the "Actions" menu of my cluster, I was given the option to create a new Distributed Switch. I simply followed the wizard, and I managed to configure one rather quickly to my specifications. Once my Distributed Switch (abbreviated DSwitch) was configured, it was time to build my port groups. Right clicking DSwitch in the network menu lead me to the New Port Group wizard, which made the process simple. I chose "Ephemeral" binding for my ESXI management group, and static for the rest, due to the fact that ESXI management would be an essential service if vSphere were to become unreachable. After that, I simply added my 3 ESXI hosts to the switch by right clicking DSwitch again and selecting "Add Host.."
+
+
+### De-configuring the Switch and creating VMKernal Ports (Part 2: Completed 3/1/2021)
+The second part of this lab was to De-Configure the Switch and create new VMKernal Ports. This was simple enough - I simply deleted the DSwitch, under the configure tab for each host in vCenter, under VMKernal Adapters, I added two new VMKernal Ports, for vMotion and vSAN respectively.
